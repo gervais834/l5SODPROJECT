@@ -42,6 +42,8 @@ const res=
                     username:{formData.username} 
                     <br />
                     email:{formData.email}
+                    <br />
+                    password:{formData.password}
                 </p>
 
             </div>
