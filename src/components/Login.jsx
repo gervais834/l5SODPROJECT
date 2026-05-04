@@ -35,7 +35,7 @@ const res=
                     <input type="email" onChange={handleChange} value={formData.email} id="email" name="email" placeholder="Enter Email" className="bg-white hover:bg-gray-300 h-10 text-black font-bold border-0 rounded text-center"/>
                      <label htmlFor="password"   className="text-white-800 text-4xl font-bold">password</label>
                     <input type="password" onChange={handleChange} name="password" value={formData.password} id="password" placeholder="Enter Password" className="bg-white hover:bg-gray-300 h-10 text-black font-bold border-0 rounded text-center"/>
-                    <button  className="bg-blue-700 hover:bg-blue-800 mt-20 ml-40 w-full h-10 rounded">register</button>
+                    <button  className="bg-blue-600 hover:bg-blue-800 mt-20 ml-40 w-full h-10 rounded">register</button>
 
                 </form>
                 <p>
